@@ -1,0 +1,1 @@
+Ye PG abhi coming soon hai. Jab open ho, is folder me cover.jpg aur photo-1.jpg, photo-2.jpg ... daalo aur data/pgs.json me status "live" karo. README dekho.

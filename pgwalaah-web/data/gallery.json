@@ -1,0 +1,82 @@
+[
+ {
+  "file": "gallery-01.jpg",
+  "category": "Rooms",
+  "caption": "Single sharing room with study desk and wardrobe"
+ },
+ {
+  "file": "gallery-02.jpg",
+  "category": "Rooms",
+  "caption": "Single sharing room"
+ },
+ {
+  "file": "gallery-03.jpg",
+  "category": "Rooms",
+  "caption": "Double sharing room"
+ },
+ {
+  "file": "gallery-04.jpg",
+  "category": "Rooms",
+  "caption": "Double sharing room"
+ },
+ {
+  "file": "gallery-05.jpg",
+  "category": "Rooms",
+  "caption": "Single sharing room with wardrobe"
+ },
+ {
+  "file": "gallery-06.jpg",
+  "category": "Rooms",
+  "caption": "Study desk, wardrobe and AC"
+ },
+ {
+  "file": "gallery-07.jpg",
+  "category": "Rooms",
+  "caption": "Triple sharing room"
+ },
+ {
+  "file": "gallery-08.jpg",
+  "category": "Rooms",
+  "caption": "Shared room with natural light"
+ },
+ {
+  "file": "gallery-09.jpg",
+  "category": "Rooms",
+  "caption": "Double sharing room with attached washroom"
+ },
+ {
+  "file": "gallery-10.jpg",
+  "category": "Rooms",
+  "caption": "Double sharing room with locker and study desk"
+ },
+ {
+  "file": "gallery-11.jpg",
+  "category": "Rooms",
+  "caption": "Double sharing room with bedside lamp"
+ },
+ {
+  "file": "gallery-12.jpg",
+  "category": "Washrooms",
+  "caption": "Washroom with rain shower"
+ },
+ {
+  "file": "gallery-13.jpg",
+  "category": "Washrooms",
+  "caption": "Washroom with shower area"
+ },
+ {
+  "file": "gallery-14.jpg",
+  "category": "Common areas",
+  "caption": "Common lounge"
+ },
+ {
+  "file": "gallery-15.jpg",
+  "category": "Common areas",
+  "caption": "Central atrium"
+ },
+ {
+  "file": "gallery-16.jpg",
+  "category": "Building",
+  "caption": "Building exterior"
+ }
+]

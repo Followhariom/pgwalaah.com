@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pgwalaah.com/sitemap.xml
